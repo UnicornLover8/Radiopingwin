@@ -305,8 +305,13 @@ void loop() {
     while (Serial.available()) {
       Serial.read();
     }
-
+  if (liczba > 0) {
+    rozpocznijWysylanie((uint32_t)liczba);
+  } 
+  else {
+    Serial.println("Podaj liczbe wieksza od zera.");
   }
+ }
 
   // Wykonujemy wysylanie
   wysylajPakiety();

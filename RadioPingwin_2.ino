@@ -10,7 +10,7 @@
 
 // MAC DRUGIEJ PLYTKI
 const uint8_t MAC_DRUGIEJ_PLYTKI[6] = {
-  0x70, 0x4B, 0xCA, 0x17, 0x65, 0x6C
+  0x48, 0xAF, 0xF3, 0x6F, 0xA1, 0xC4
 };
 
 // Kanal Wi-Fi
@@ -305,8 +305,13 @@ void loop() {
     while (Serial.available()) {
       Serial.read();
     }
-
+   if (liczba > 0) {
+    rozpocznijWysylanie((uint32_t)liczba);
+  } 
+  else {
+    Serial.println("Podaj liczbe wieksza od zera.");
   }
+}
 
   // Wykonujemy wysylanie
   wysylajPakiety();

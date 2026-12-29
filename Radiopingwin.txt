@@ -1,1 +1,3 @@
 Projekt grupowy radiopingwin
+
+Update: kod nie dzialal bez pewnego fragmentu i juz dziala
